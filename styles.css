@@ -288,6 +288,7 @@ p
     border: none;
     font-size: 24px;
     font-weight: 700;
+    border-radius: 10px;
 }
 
 
@@ -390,6 +391,7 @@ nav ol
 /* MEDIA QUERIES */
 @media screen and (max-width: 480px) /* For smartphones */
 {
+    body {font-size: 16px;}
     /* Nav bar */
     header {padding: 16px 6%;}
     .logo {width: 104px;}
@@ -413,14 +415,18 @@ nav ol
     }
 
     /* More Than You're Favourite Studio */
-    .button {padding: 30px 100px}
+    .button {padding: 30px 50px}
 
     /* Newsletter signup */
     .newsletters, .input-text 
     {
         font-size: 16px;
         border-radius: 0;
-    
+    }
+
+    .button-2 {padding: 40px 50px;}
+    .form-submit{
+        font-size: 16px;
     }
 
 
