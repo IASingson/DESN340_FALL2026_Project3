@@ -187,8 +187,8 @@ p
 
 .card-img-wrap
 {
-    width: 90%;
-    height: 90%;
+    width: 540px;
+    height: 500px;
     aspect-ratio: 1/1;
     overflow: hidden;
 }
@@ -386,6 +386,11 @@ nav ol
     content: ">";
     color: #C48C64;
     margin-right: 10px;
+}
+
+.card-padding
+{
+    padding: 0 40px 40px 60px;
 }
 
 /* MEDIA QUERIES */
