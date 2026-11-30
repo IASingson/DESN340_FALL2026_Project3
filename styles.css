@@ -396,7 +396,10 @@ nav ol
 /* MEDIA QUERIES */
 @media screen and (max-width: 480px) /* For smartphones */
 {
+    header {padding: 16px 6%;}
+    .section-padding {padding: 40px 0;}
     body, p {font-size: 16px;}
+
     /* Nav bar */
     header {padding: 16px 6%;}
     .logo {width: 104px;}
@@ -460,6 +463,25 @@ nav ol
         height: 100%;
     }
 
+    /* SERVICES */
+    .card-img {display: none;}
+    .card-img-wrap
+    {
+        width: 0;
+        height: 0;
+    }
+    .h2-card-smartphone
+    {
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    .h3-card-smartphone 
+    {
+        font-size: 24px;
+        font-weight: 700;                                                                      
+    }
+    
 
 }
 
