@@ -171,6 +171,31 @@ p
 {
     width: 40px;
     height: 40px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 50px;
+}
+
+.fb-icon
+{
+    background-image: url(images/fb-icon.svg);
+}
+
+.fb-icon:hover
+{
+    background-image: url(images/fb-icon-hover.svg);
+}
+
+.insta-icon
+{
+    background-image: url(images/insta-icon.svg);
+    margin-right: 0px;
+}
+
+.insta-icon:hover
+{
+    background-image:url(images/insta-icon-hover.svg);
 }
 
 .about-hero-img
