@@ -436,6 +436,12 @@ nav ol
     padding: 0 40px 40px 60px;
 }
 
+.little-otter-book-title
+{
+    font-size: 40px;
+    font-family: "Merriweather", serif;
+}
+
 /* MEDIA QUERIES */
 @media screen and (max-width: 480px) /* For smartphones */
 {
