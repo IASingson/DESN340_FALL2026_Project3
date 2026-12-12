@@ -203,17 +203,18 @@ p
     background-image: url(images/about-hero-img.jpg);
 }
 
+
+.card-img-wrap
+{
+    width: 100%;
+    aspect-ratio: 530/510;
+}
+
 .card-img
 {
     width: 100%;
     height: 100%;
     object-fit: cover;
-}
-
-.card-img-wrap
-{
-    width: 540px;
-    height: 500px;
 }
 
 .homepage-card
