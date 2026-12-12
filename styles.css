@@ -214,8 +214,6 @@ p
 {
     width: 540px;
     height: 500px;
-    aspect-ratio: 1/1;
-    overflow: hidden;
 }
 
 .homepage-card
@@ -248,15 +246,16 @@ p
 
 .photo-of-owner-wrap
 {
-    width: 515px;
-    height: 400px;
+    width: 100%;
+    aspect-ratio: 515/400;
 }
 
 .photo-of-owner
 {
     width: 100%;
     height: 100%;
-    object-fit:cover;
+    object-fit: cover;
+
 }
 
 
