@@ -447,6 +447,12 @@ nav ol
 /* MEDIA QUERIES */
 @media screen and (max-width: 480px) /* For smartphones */
 {
+    html, body
+    {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+    
     header {padding: 16px 6%;}
     .section-padding {padding: 40px 0;}
     body, p {font-size: 16px;}
@@ -461,7 +467,7 @@ nav ol
 
     /* Hero section */
     .hero-img {height: 400px;}
-    h1 {font-size: 56px;}
+    h1 {font-size: 48px;}
     .h1-subheading {font-size: 24px;}
 
     /* Warm, Welcoming, and Muddy section */
@@ -472,6 +478,8 @@ nav ol
         height: 70%;
         aspect-ratio: 16/9;
     }
+
+    .homepage-card p {font-size: 24px;}
 
     /* More Than You're Favourite Studio */
     .button {padding: 30px 50px}
