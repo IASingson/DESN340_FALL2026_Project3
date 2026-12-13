@@ -283,6 +283,7 @@ p
     font-family: "Merriweather", serif;
     font-weight: 400;
     font-size: 40px;
+    margin-bottom: 20px;
 }
 
 .button:hover
@@ -355,7 +356,8 @@ p
 .paragraph-container
 {
     width: 80%;
-    margin: 0 auto;
+    height: auto;
+    margin: 0 auto 40px auto;
 }
 
 .paragraph-container-2
@@ -481,7 +483,6 @@ nav ol
         border-radius: 0;
     }
 
-    .button-2 {padding: 40px 50px;}
     .form-submit{
         font-size: 16px;
     }
@@ -512,23 +513,71 @@ nav ol
         height: 100%;
     }
 
+    /* Little Otter Books */
+    .h1-littleotters
+    {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .little-otter-book-title 
+    {
+        font-size: 32px;
+        margin: 32px 0px 0 20px;
+    }
+
+    .little-otter-book-title2
+    {
+        margin-left: 0px;
+    }
+    
+    .text-wrapper
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 94%;
+        height: 100%;   
+    }
+
+
+    .paragraph-container 
+    {
+        text-align: justify;
+        margin: 0 36px;
+    }
+
+    .paragraph-container-2
+    {
+        text-align: justify;
+        margin: 0 36px;
+    }
+
+    .button-2 
+    {
+        padding: 30px 50px;
+        font-size: 24px;
+    }
+
     /* SERVICES */
     .card-img {display: none;}
-    .card-img-wrap
+    .card-img-wrap, .book-img-wrap
     {
         width: 0;
         height: 0;
     }
-    .h2-card-smartphone
+    .h2-phone
     {
-        font-size: 32px;
+        font-size: 24px;
         font-weight: 700;
+        text-align: center;
     }
 
     .h3-card-smartphone 
     {
-        font-size: 24px;
-        font-weight: 700;                                                                      
+        font-size: 16px;
+        font-weight: 700; 
+        text-align: center;                                                                     
     }
     
 
@@ -536,5 +585,145 @@ nav ol
 
 @media screen and (min-width: 481px) and (max-width: 768px) /* For tablets */
 {
+
+    header {padding: 16px 6%;}
+    .section-padding {padding: 40px 0;}
+    body, p {font-size: 24px;}
+
+    /* Nav bar */
+    header {padding: 16px 6%;}
+    .logo {width: 104px;}
+    nav {display: none;}
+    .nav-visit {display: none;}
+    .hamburger {display: flex;}
+    .hero-icon {display: none}
+
+    /* Hero section */
+    .hero-img {height: 400px;}
+    h1 {font-size: 56px;}
+    .h1-subheading {font-size: 24px;}
+
+    /* Warm, Welcoming, and Muddy section */
+    h2 {font-size: 40px;}
+    .homepage-card
+    {
+        width: 100%;
+        height: 70%;
+        aspect-ratio: 16/9;
+    }
+
+    /* More Than You're Favourite Studio */
+    .button {padding: 30px 50px}
+
+    /* Newsletter signup */
+    .newsletters, .input-text 
+    {
+        font-size: 16px;
+        border-radius: 0;
+    }
+
+    .button-2 {padding: 40px 50px;}
+    .form-submit{
+        font-size: 16px;
+    }
     
+
+    /* ABOUT US */
+    
+    .breadcrumbs {display: none;}
+    .breadcrumbs-padding {padding: 0;}
+
+    .about-hero-text
+    {
+        font-size: 32px; 
+        text-align: center;
+        margin-left: 0;
+        margin-top: 24%;
+    }
+    #quote-author {margin-left: 0%;}
+
+    .about-hero-img
+    {
+        background-image:none;
+        background-color: #136284;
+        opacity: 70%;
+    }
+
+    .photo-of-owner
+    {
+        width: 100%;
+        height: 100%;
+    }
+
+    .about-paragraph-md
+    {
+        text-align: justify;
+    }
+
+    /* Little Otter Books */
+    .h1-littleotters
+    {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .little-otter-book-title 
+    {
+        font-size: 32px;
+        margin: 32px 0px 0 20px;
+    }
+
+    .little-otter-book-title2
+    {
+        margin-left: 0px;
+    }
+    
+    .text-wrapper
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        height: 100%;   
+    }
+
+    .paragraph-container 
+    {
+        text-align: justify;
+        margin-top: 0;
+    }
+
+    .paragraph-container-2
+    {
+        text-align: justify;
+        margin-top: 0;
+    }
+
+    .button-2 
+    {
+        padding: 30px 50px;
+        font-size: 24px;
+    }
+
+    
+    /* SERVICES */
+    .card-img {display: none;}
+    .card-img-wrap, .book-img-wrap
+    {
+        width: 0;
+        height: 0;
+    }
+    .h2-phone
+    {
+        font-size: 32px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .h3-card-smartphone 
+    {
+        font-size: 24px;
+        font-weight: 700;
+        text-align: center;                                                                 
+    }
 }

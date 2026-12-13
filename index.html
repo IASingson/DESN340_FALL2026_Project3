@@ -18,7 +18,7 @@
         <!-- STYLE SHEETS: Normal, layout, styles-->
     	<link rel="stylesheet" href="normalize.css"> <!-- Normalize browser default settings -->
 	    <link rel="stylesheet" href="layout.css"> <!-- This controls our stucture and layout -->
-	    <link rel="stylesheet" href="styles.css"> <!-- This is where we add all the styling to the elements of the pages -->
+	    <link rel="stylesheet" href="style.css"> <!-- This is where we add all the styling to the elements of the pages -->
 
         <!-- FONTS: Merriweathear, Lato -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,21 +80,21 @@
                     <!-- Row one start: three columns -->
                     <div class="row row-justify-center">
                         <!-- Column one: Pottery Classes -->
-                        <div class="col col-lg-4 col-sm-12">
+                        <div class="col col-lg-4 col-md-12 col-sm-12">
                             <div class="homepage-card">
                                 <p class="text-bold">Pottery Classes</p>
                             </div>
                         </div>
 
                         <!-- Column two: Workshops -->
-                        <div class="col col-lg-4 col-sm-12">
+                        <div class="col col-lg-4 col-md-12 col-sm-12">
                             <div class="homepage-card homepage-card-2">
                                 <p class="text-bold">Workshops</p>
                             </div>
                         </div>
                         
                         <!-- Column three: Firing Services -->
-                        <div class="col col-lg-4 col-sm-12">
+                        <div class="col col-lg-4 col-md-12 col-sm-12">
                             <div class="homepage-card homepage-card-3">
                                 <p class="text-bold">Firing Services</p>
                             </div>
@@ -111,7 +111,7 @@
 
                     <!-- Row one start -->
                     <div class="row row-justify-center">
-                        <div class="col col-lg-6 col-sm-12">
+                        <div class="col col-lg-6 col-md-12 col-sm-12">
                             <p class="text-center">We sell pottery too. Come check out our market page or come visit us in person!</p>
                         </div>
                     </div>
@@ -119,7 +119,7 @@
 
                     <!-- Row two start: button-->
                     <div class="row row-justify-center">
-                        <div class="col col-lg-6 col-sm-12 text-center">
+                        <div class="col col-lg-6 col-md-12 col-sm-12 text-center">
                             <a href="https://viva-clayworks.myshopify.com/" target="_blank" class="button">Take me there</a>
                         </div>
                     </div>
@@ -135,7 +135,7 @@
                     <!-- Newsletter signup form: need to match the mockup--> 
                     <form class="newsletter-form">
                         <div class="field">
-                            <select id="newsletters" name="newsletter" class="newsletters text-center">
+                            <select id="newsletters" name="newsletter" label="newsletter" class="newsletters text-center">
                                 <option value="">- Select a Newsletter -</option>
                                 <option value="viva-clayworks-newsletter">Viva Clayworks Newsletter</option>
                                 <option value="workshops">Workshops</option>
@@ -145,7 +145,7 @@
                             </select>
                         </div>
                         <div class="field">
-                            <input type="text" id="email" class="input-text text-center" placeholder="Enter your email">
+                            <input type="text" id="email" label="email" class="input-text text-center" placeholder="Enter your email">
                         </div>
                         <input type="submit" class="button-secondary form-submit" value="Sign Up">
                     </form>
