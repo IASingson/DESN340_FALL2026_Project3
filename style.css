@@ -500,6 +500,8 @@ nav ol
     .breadcrumbs {display: none;}
     .breadcrumbs-padding {padding: 0;}
 
+    .h1-center {padding-left: 28%;}
+
     .about-hero-text
     {
         font-size: 32px; 
@@ -524,8 +526,8 @@ nav ol
     /* Little Otter Books */
     .h1-littleotters
     {
-        font-size: 48px;
-        text-align: center;
+        font-size: 32px;
+        padding-left: 20%;
     }
 
     .little-otter-book-title 
@@ -544,7 +546,7 @@ nav ol
         display: flex;
         flex-direction: column;
         gap: 0;
-        width: 94%;
+        width: 100%;
         height: 100%;   
     }
 
@@ -610,7 +612,7 @@ nav ol
     .hero-img {height: 400px;}
     h1 {font-size: 56px;}
     .h1-subheading {font-size: 24px;}
-
+    
     /* Warm, Welcoming, and Muddy section */
     h2 {font-size: 40px;}
     .homepage-card
@@ -671,8 +673,8 @@ nav ol
     /* Little Otter Books */
     .h1-littleotters
     {
-        font-size: 48px;
-        text-align: center;
+        font-size: 40px;
+        padding-left: 14%;
     }
 
     .little-otter-book-title 
@@ -734,4 +736,6 @@ nav ol
         font-weight: 700;
         text-align: center;                                                                 
     }
+
+    .h1-center {padding-left:34%;}
 }
